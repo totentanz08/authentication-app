@@ -1,0 +1,1 @@
+D:\kloudius-assessment\AuthenticationApp\android\app\build\intermediates\cxx\Debug\1nr271t5\obj\arm64-v8a

@@ -1,0 +1,6 @@
+D:\kloudius-assessment\AuthenticationApp\android\app\.cxx\Debug\1nr271t5\x86_64\rnasyncstorage_autolinked_build\CMakeFiles\react_codegen_rnasyncstorage.dir\react\renderer\components\rnasyncstorage\ComponentDescriptors.cpp.o
+D:\kloudius-assessment\AuthenticationApp\android\app\.cxx\Debug\1nr271t5\x86_64\rnasyncstorage_autolinked_build\CMakeFiles\react_codegen_rnasyncstorage.dir\react\renderer\components\rnasyncstorage\EventEmitters.cpp.o
+D:\kloudius-assessment\AuthenticationApp\android\app\.cxx\Debug\1nr271t5\x86_64\rnasyncstorage_autolinked_build\CMakeFiles\react_codegen_rnasyncstorage.dir\react\renderer\components\rnasyncstorage\Props.cpp.o
+D:\kloudius-assessment\AuthenticationApp\android\app\.cxx\Debug\1nr271t5\x86_64\rnasyncstorage_autolinked_build\CMakeFiles\react_codegen_rnasyncstorage.dir\react\renderer\components\rnasyncstorage\ShadowNodes.cpp.o
+D:\kloudius-assessment\AuthenticationApp\android\app\.cxx\Debug\1nr271t5\x86_64\rnasyncstorage_autolinked_build\CMakeFiles\react_codegen_rnasyncstorage.dir\react\renderer\components\rnasyncstorage\States.cpp.o
+D:\kloudius-assessment\AuthenticationApp\android\app\.cxx\Debug\1nr271t5\x86_64\rnasyncstorage_autolinked_build\CMakeFiles\react_codegen_rnasyncstorage.dir\rnasyncstorage-generated.cpp.o
